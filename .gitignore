@@ -1,0 +1,14 @@
+node_modules/
+dist/
+dist-win/
+build/
+__pycache__/
+*.log
+Library/
+Temp/
+Builds/
+obj/
+bin/
+
+# files >95MB (GitHub limit)
+/dist-win/ImmortalAscension/immortal-ascension.exe
