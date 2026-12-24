@@ -12,3 +12,10 @@ bin/
 
 # files >95MB (GitHub limit)
 /dist-win/ImmortalAscension/immortal-ascension.exe
+
+# iOS CI generated
+ios/App/Web/
+ios/*.xcodeproj/
+ios/DerivedData/
+ios/Payload/
+ios/*.ipa
